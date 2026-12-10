@@ -1,4 +1,10 @@
 
+### 1.7.5
+
+[pinus-protocol][pinus] 安全修复：畸形消息 ID 可导致前端服务器拒绝服务，请尽快升级
+
+[pinus] 修复 pinus add 时 checkPort 模糊匹配导致误报端口占用
+
 ### 1.7.4
 
 [pinus] 修复 jsclient build.js 的 msgId 变长编码字节序与服务端不一致，reqId 为 128 的倍数时该请求收不到响应 [#865](https://github.com/node-pinus/pinus/issues/865)
