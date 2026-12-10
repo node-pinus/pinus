@@ -1,5 +1,4 @@
 {
-  "lerna": "8.1.8",
   "packages": [
     "packages/pinus",
     "packages/pinus-admin",
@@ -19,5 +18,6 @@
     "examples/robot-sample"
   ],
   "version": "1.7.4",
-  "npmClient": "yarn"
+  "npmClient": "yarn",
+  "$schema": "node_modules/lerna/schemas/lerna-schema.json"
 }

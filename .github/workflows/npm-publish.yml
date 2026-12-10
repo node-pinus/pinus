@@ -5,6 +5,11 @@ on:
     - '.github/NPM_PUBLISH_VERSION.md'
     branches:
       - master # Change this to your default branch
+  workflow_dispatch:
+# npm Trusted Publishing (OIDC)：id-token 用于换取 npm 临时发布凭证，contents 用于推送版本提交和 tag
+permissions:
+  contents: write
+  id-token: write
 jobs:
   npm-publish:
     name: npm-publish
@@ -16,8 +21,7 @@ jobs:
     - name: Set up Node.js
       uses: actions/setup-node@master
       with:
-        node-version: 18
-        registry-url: https://registry.npmjs.org/
+        node-version: 22
     - run: git remote set-url origin https://node-pinus:${{ secrets.GITHUB_TOKEN }}@github.com/node-pinus/pinus.git
     - run: git checkout origin/master -B master
     - run: git config --global user.email "mybios@qq.com"
@@ -28,13 +32,8 @@ jobs:
     - run: git checkout yarn.lock
     - run: yarn run version `head -n +1 .github/NPM_PUBLISH_VERSION.md` --no-push --force-publish --yes
     - run: yarn run publish from-package --no-push --no-git-reset --yes --force-publish --registry https://registry.npmjs.org/
-      env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_AUTH_TOKEN}}
     - run: git status
     - run: git push origin --tags
     - run: git push origin master 
     env: # More info about the environment variables in the README
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # Leave this as is, it's automatically generated
-      NPM_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
-      # setup-node 生成的 .npmrc 引用 ${NODE_AUTH_TOKEN}，yarn install 步骤也需要该变量存在
-      NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
