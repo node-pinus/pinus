@@ -180,5 +180,16 @@ describe('Pinus protocol test', function() {
       msg.should.equal(Protocol.strdecode(res.body));
     });
 
+    it('should throw when decoding negative message id', function() {
+      var buf = Buffer.from([0x00, 0xff, 0xff, 0xff, 0xff, 0x0f, 0x00]);
+      (function() { Message.decode(buf); }).should.throw();
+    });
+
+    it('should throw when encoding negative message id', function() {
+      (function() {
+        Message.encode(-1, Message.TYPE_RESPONSE, false, null, Buffer.from('{}'));
+      }).should.throw();
+    });
+
   });
 });

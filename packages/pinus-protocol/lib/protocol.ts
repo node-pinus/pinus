@@ -132,6 +132,9 @@ export namespace Message {
    * @return {Buffer}               encode result
    */
   export function encode(id: number, type: number, compressRoute: boolean, route: number | string | Buffer, msg: Buffer, compressGzip?: boolean) {
+    if (msgHasId(type) && id < 0) {
+      throw new Error('invalid message id: ' + id);
+    }
     // caculate message max length
     let idBytes = msgHasId(type) ? caculateMsgIdBytes(id) : 0;
     let msgLen = MSG_FLAG_BYTES + idBytes;
@@ -211,6 +214,9 @@ export namespace Message {
         offset++;
         i++;
       } while (m >= 128);
+      if (id < 0) {
+        throw new Error('message id is overflow');
+      }
     }
 
     // parse route

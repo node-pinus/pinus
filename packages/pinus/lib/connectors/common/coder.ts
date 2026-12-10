@@ -15,7 +15,12 @@ let encode = function (this: IConnector ,  reqId: number, route: string, msg: an
 };
 
 let decode = function (this: any ,  msg: any) {
-    msg = Message.decode(msg.body);
+    try {
+        msg = Message.decode(msg.body);
+    } catch (err) {
+        logger.error('fail to decode message: %s', err.message);
+        return null;
+    }
     let route = msg.route;
 
     // decode use dictionary
