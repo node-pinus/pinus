@@ -1,7 +1,7 @@
 
 ### 1.7.5
 
-[pinus-protocol][pinus] 安全修复：畸形消息 ID 可导致前端服务器拒绝服务，请尽快升级
+[pinus-protocol][pinus] 安全修复：畸形消息 ID 可导致前端服务器拒绝服务，请尽快升级（[GHSA-hjc4-fmmq-97xw](https://github.com/node-pinus/pinus/security/advisories/GHSA-hjc4-fmmq-97xw)）
 
 [pinus] 修复 pinus add 时 checkPort 模糊匹配导致误报端口占用
 
