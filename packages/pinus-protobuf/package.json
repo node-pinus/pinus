@@ -1,6 +1,11 @@
 {
   "name": "pinus-protobuf",
   "version": "1.7.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "packages/pinus-protobuf"
+  },
   "main": "./dist/protobuf",
   "types": "./lib/protobuf",
   "files": [

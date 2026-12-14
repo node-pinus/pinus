@@ -1,6 +1,11 @@
 {
   "name": "pinus-robot-plugin",
   "version": "1.7.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "plugins/pinus-robot-plugin"
+  },
   "description": "pinus robot plugin",
   "files": [
     "dist",

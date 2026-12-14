@@ -1,6 +1,11 @@
 {
   "name": "pinus-admin-web",
   "version": "1.7.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "tools/pinus-admin-web"
+  },
   "private": false,
   "dependencies": {
     "body-parser": "1.20.2",

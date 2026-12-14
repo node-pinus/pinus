@@ -5,7 +5,8 @@
   "homepage": "https://github.com/node-pinus/pinus",
   "repository": {
     "type": "git",
-    "url": "git@github.com:node-pinus/pinus.git"
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "packages/pinus"
   },
   "scripts": {
     "build": "tsc",

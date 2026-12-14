@@ -35,7 +35,8 @@
   "types": "./index.ts",
   "repository": {
     "type": "git",
-    "url": "git://github.com/node-pinus/pinus.git"
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "tools/pinus-robot"
   },
   "keywords": [
     "pinus",

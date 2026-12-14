@@ -1,6 +1,11 @@
 {
 	"name": "pinus-scheduler",
 	"version": "1.7.4",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/node-pinus/pinus.git",
+		"directory": "packages/pinus-scheduler"
+	},
 	"author": "mybios <mybios@qq.com>",
 	"main": "./dist/schedule",
 	"types": "./lib/schedule",

@@ -2,6 +2,11 @@
  "name": "pinus-monitor",
  "description": "monitor the operating-system and process information",
  "version": "1.7.4",
+ "repository": {
+  "type": "git",
+  "url": "git+https://github.com/node-pinus/pinus.git",
+  "directory": "packages/pinus-monitor"
+ },
  "main": "./dist/index",
  "types": "./lib/index",
  "files": [

@@ -1,6 +1,11 @@
 {
     "name": "pinus-admin",
     "version": "1.7.4",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/node-pinus/pinus.git",
+        "directory": "packages/pinus-admin"
+    },
     "main": "./dist/index",
     "types": "./lib/index",
     "files": [

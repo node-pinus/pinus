@@ -11,7 +11,11 @@
     "ci": "yarn run test",
     "gen-api-ref": "node ../../node_modules/typedoc/bin/typedoc --mode file --hideGenerator --excludeExternals --ignoreCompilerErrors --out ../../run/site/public/api-reference/pinus-cli lib/"
   },
-  "repository": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "tools/pinus-cli"
+  },
   "keywords": [
     "pinus",
     "command",

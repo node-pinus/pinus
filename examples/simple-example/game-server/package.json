@@ -1,6 +1,11 @@
 {
     "name": "pinus-simple-example-game-server",
     "version": "1.7.4",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/node-pinus/pinus.git",
+        "directory": "examples/simple-example/game-server"
+    },
     "private": false,
     "bin": {
         "$": "./dist/bin/app.js"

@@ -31,7 +31,7 @@ jobs:
     - run: yarn build
     - run: git checkout yarn.lock
     - run: yarn run version `head -n +1 .github/NPM_PUBLISH_VERSION.md` --no-push --force-publish --yes
-    - run: yarn run publish from-package --no-push --no-git-reset --yes --force-publish --registry https://registry.npmjs.org/
+    - run: yarn run publish from-package --no-push --no-git-reset --yes --force-publish --registry https://registry.npmjs.org/ --loglevel verbose
     - run: git status
     - run: git push origin --tags
     - run: git push origin master 

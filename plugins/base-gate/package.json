@@ -16,7 +16,11 @@
     "ci": "npm run test",
     "gen-api-ref": "node ../../node_modules/typedoc/bin/typedoc --mode file --hideGenerator --excludeExternals --ignoreCompilerErrors --out ../../run/site/public/api-reference/base-database src/"
   },
-  "repository": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "plugins/base-gate"
+  },
   "keywords": [
     "pinus"
   ],

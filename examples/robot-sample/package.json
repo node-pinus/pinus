@@ -5,7 +5,8 @@
   "description": "A distributed load test framework",
   "repository": {
     "type": "git",
-    "url": "https://github.com/node-pinus/pinus"
+    "url": "git+https://github.com/node-pinus/pinus.git",
+    "directory": "examples/robot-sample"
   },
   "engines": {
     "node": ">=12.9.0"

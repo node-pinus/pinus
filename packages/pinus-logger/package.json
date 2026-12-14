@@ -1,6 +1,11 @@
 {
     "name": "pinus-logger",
     "version": "1.7.4",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/node-pinus/pinus.git",
+        "directory": "packages/pinus-logger"
+    },
     "private": false,
     "main": "./dist/index",
     "types": "./lib/index",
