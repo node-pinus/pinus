@@ -1,7 +1,7 @@
 {
  "name": "pinus-monitor",
  "description": "monitor the operating-system and process information",
- "version": "1.7.4",
+ "version": "1.7.5",
  "repository": {
   "type": "git",
   "url": "git+https://github.com/node-pinus/pinus.git",

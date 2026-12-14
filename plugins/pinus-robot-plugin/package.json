@@ -1,6 +1,6 @@
 {
   "name": "pinus-robot-plugin",
-  "version": "1.7.4",
+  "version": "1.7.5",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/node-pinus/pinus.git",
@@ -27,7 +27,7 @@
   "main": "./dist/index",
   "types": "./src/index",
   "dependencies": {
-    "pinus": "^1.7.4",
+    "pinus": "^1.7.5",
     "yargs": "^17.0.1"
   },
   "devDependencies": {

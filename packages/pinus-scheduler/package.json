@@ -1,6 +1,6 @@
 {
 	"name": "pinus-scheduler",
-	"version": "1.7.4",
+	"version": "1.7.5",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/node-pinus/pinus.git",
@@ -28,7 +28,7 @@
 		"node": ">=12.9.0"
 	},
 	"dependencies": {
-		"pinus-logger": "^1.7.4"
+		"pinus-logger": "^1.7.5"
 	},
 	"devDependencies": {
 		"@types/node": "^12.20.41",
